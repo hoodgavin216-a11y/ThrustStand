@@ -46,5 +46,6 @@ Analyzed acceleration as a combined xyz scalar.
 Used Peak-to-Peak, Crest Factor, Rolling Average, and Frequency Residuals to find anomolies and colleration within the data.
 Finally created a program to complete a Fast Fourier Transform and find max amplitude corresponding frequency. 
 
-
+11/28/2026
+Created a python function to complete a FFT on any necessary parameters, combining the principles for 11/27/2026 
 
