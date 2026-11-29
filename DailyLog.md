@@ -47,5 +47,10 @@ Used Peak-to-Peak, Crest Factor, Rolling Average, and Frequency Residuals to fin
 Finally created a program to complete a Fast Fourier Transform and find max amplitude corresponding frequency. 
 
 11/28/2026
-Created a python function to complete a FFT on any necessary parameters, combining the principles for 11/27/2026 
+Began work on a python function to complete a FFT on any necessary parameters, combining the principles for 11/27/2026
+This will combine all key python principles for easily ultization once parts arrive and I'm able to create the physicial thrust stand and derive real values. 
+
+11/29/2026
+Finalizing the FFT Skeleton Function
+Adding a Returned Dictionary, Plotting, and an exportable Spectrum Table
 
