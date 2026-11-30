@@ -54,3 +54,9 @@ This will combine all key python principles for easily ultization once parts arr
 Finalizing the FFT Skeleton Function.
 Adding a Returned Dictionary, Plotting, and an exportable Spectrum Table.
 
+11/30/2026
+Completed some additional research on FFT.
+I realized that the current program doesn't use a Hanning window.
+Also realized that my current magnitude of a 3D vector equation ignores all negative acceleration values.
+Reworked my FFT Skeleton to accommodate these factors.
+
