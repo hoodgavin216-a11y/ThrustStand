@@ -59,4 +59,7 @@ Completed some additional research on FFT.
 I realized that the current program doesn't use a Hanning window.
 Also realized that my current magnitude of a 3D vector equation ignores all negative acceleration values.
 Reworked my FFT Skeleton to accommodate these factors.
+Ran test on FFT Skeleton using a public repository containing acceleration values and corresponding FFT analysis.
+My values where within a ~0.0001 Hz margin of error of the repositories. 
+
 
