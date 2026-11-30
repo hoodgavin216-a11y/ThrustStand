@@ -1,1 +1,6 @@
+Folder countaining all key and practice analysis files. 
 
+All code is ran and writen in Google Colab, a free cloud-based python environment not dissimilar to Jupyter Notebook.
+The folder includes all of the work done for this project inrelation to anaylsis, including learning how to use Google Colab.
+It includes all programs as well as their corresponding tests.
+Each file is orginized by relevance and recency using number ordering at the start of the file. 
