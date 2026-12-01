@@ -63,5 +63,6 @@ Ran test on FFT Skeleton using a public repository containing acceleration value
 My values where within a ~0.0001 Hz margin of error of the repositories. 
 
 12/1/2026
-
+Researching Momentum Theory to calculate motor efficiency.
+Learning basic concepts like Bernoulli's Principles and Mass Flow Rate.
 
