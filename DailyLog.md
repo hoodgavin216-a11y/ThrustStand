@@ -66,3 +66,9 @@ My values where within a ~0.0001 Hz margin of error of the repositories.
 Researching Momentum Theory to calculate motor efficiency.
 Learning basic concepts like Bernoulli's Principles and Mass Flow Rate.
 
+12/2/2026
+Finalized notes on momentum theory 
+
+12/3/2026
+Beginning work on python script to calculate motor efficiency with P/P
+
