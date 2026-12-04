@@ -67,8 +67,8 @@ Researching Momentum Theory to calculate motor efficiency.
 Learning basic concepts like Bernoulli's Principles and Mass Flow Rate.
 
 12/2/2026
-Finalized notes on momentum theory 
+Finalized notes on momentum theory.
 
 12/3/2026
-Beginning work on python script to calculate motor efficiency with P/P
+Beginning work on python script to calculate motor efficiency with P/P.
 
