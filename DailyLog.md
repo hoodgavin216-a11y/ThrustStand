@@ -77,4 +77,6 @@ Received propeller, current sensor, and dc motor
 Built 1st first of skeleton momentum theory colab script
 
 12/5/2026
-Printed first version of motor and sensor Head
+Printed first version of motor and sensor head
+Uploaded V1 MT script to main branch
+
