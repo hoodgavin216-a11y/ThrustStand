@@ -68,6 +68,7 @@ Learning basic concepts like Bernoulli's Principles and Mass Flow Rate.
 
 12/2/2026
 Finalized notes on momentum theory.
+Hand derived V_p equation using notes.
 
 12/3/2026
 Beginning work on python script to calculate motor efficiency with P/P.
