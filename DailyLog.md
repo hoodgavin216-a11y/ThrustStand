@@ -72,3 +72,6 @@ Finalized notes on momentum theory.
 12/3/2026
 Beginning work on python script to calculate motor efficiency with P/P.
 
+12/4/2026
+Received propeller, current sensor, and dc motor
+
