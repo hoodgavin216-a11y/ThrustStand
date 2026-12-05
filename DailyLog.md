@@ -72,6 +72,7 @@ Hand derived V_p equation using notes.
 
 12/3/2026
 Beginning work on python script to calculate motor efficiency with P/P.
+Using single functions to calculate air density and propeller area according to my notes. 
 
 12/4/2026
 Received propeller, current sensor, and dc motor
