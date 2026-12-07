@@ -82,3 +82,6 @@ Built 1st first of skeleton momentum theory colab script.
 Printed first version of motor and sensor head.
 Uploaded V1 MT script to main branch.
 
+12/6/2026
+Researched to find errors and inaccuracies in my MT script. 
+Also working on key limitations of the script (such as v_0 = 0, or flat disk inaccuracies) for the later write up.
