@@ -75,10 +75,10 @@ Beginning work on python script to calculate motor efficiency with P/P.
 Using single functions to calculate air density and propeller area according to my notes. 
 
 12/4/2026
-Received propeller, current sensor, and dc motor
-Built 1st first of skeleton momentum theory colab script
+Received propeller, current sensor, and dc motor.
+Built 1st first of skeleton momentum theory colab script.
 
 12/5/2026
-Printed first version of motor and sensor head
-Uploaded V1 MT script to main branch
+Printed first version of motor and sensor head.
+Uploaded V1 MT script to main branch.
 
