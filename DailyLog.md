@@ -86,3 +86,11 @@ Beginning work on V2 of motor and sensor head as V1 wasn't sucessful
 12/6/2026
 Researched to find errors and inaccuracies in my MT script. 
 Also working on key limitations of the script (such as v_0 = 0, or flat disk inaccuracies) for the later write up.
+
+12/7/2026
+12/8/2026
+12/9/2026
+12/10/2026
+12/11/2026
+12/12/2026
+12/13/2026
