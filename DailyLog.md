@@ -94,7 +94,7 @@ Also working on key limitations of the script (such as v_0 = 0, or flat disk ina
 12/9/2026
 
 12/10/2026
-Received parts from GT grant
+Received the rest of the parts from GT grant
 Reordered ESP32 as part was missing
 
 12/11/2026
