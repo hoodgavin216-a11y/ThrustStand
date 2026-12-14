@@ -101,6 +101,12 @@ Reordered ESP32 as part was missing
 Set up esp32 connection and began wiring
 
 12/12/2026
+Esp32 seems to have an electrical failure. 
+Spent a few hours debugging with a milimeter, almost garrenteeed failure in the RX and TX shield. 
 
 12/13/2026
+Ordered a Arduino r4 as a replacement to the esp32
+
+12/14/2026
+CADing new design for head plate
 
