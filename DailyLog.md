@@ -88,6 +88,7 @@ Researched to find errors and inaccuracies in my MT script.
 Also working on key limitations of the script (such as v_0 = 0, or flat disk inaccuracies) for the later write up.
 
 12/7/2026
+Fixed key inaccuracies within the script: eliminating NaNs and 0s in sensor readings, adding log graph, and re-creating density function. (NEED TO DO)
 
 12/8/2026
 
@@ -98,7 +99,8 @@ Received the rest of the parts from GT grant
 Reordered ESP32 as part was missing
 
 12/11/2026
-Set up esp32 connection and began wiring
+Set up esp32 connection and began wiring.
+Set up breadboard with MPU, Load Cell, and IR sensor. 
 
 12/12/2026
 Esp32 seems to have an electrical failure. 
@@ -108,5 +110,6 @@ Spent a few hours debugging with a milimeter, almost garrenteeed failure in the 
 Ordered a Arduino r4 as a replacement to the esp32
 
 12/14/2026
-CADing new design for head plate
+Creating new design for head plate
+Loading CAD models for MPU6050, kg Load Cell, and TCRT5000. 
 
