@@ -107,9 +107,10 @@ Esp32 seems to have an electrical failure.
 Spent a few hours debugging with a milimeter, almost garrenteeed failure in the RX and TX shield. 
 
 12/13/2026
-Ordered a Arduino r4 as a replacement to the esp32
+Ordered a Arduino r4 as a replacement to the esp32.
 
 12/14/2026
-Creating new design for head plate
+Creating new design for head plate.
 Loading CAD models for MPU6050, kg Load Cell, and TCRT5000. 
+Organizing to print at local maker space.
 
