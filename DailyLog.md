@@ -81,7 +81,7 @@ Built 1st first of skeleton momentum theory colab script.
 12/5/2026
 Printed first version of motor and sensor head.
 Uploaded V1 MT script to main branch.
-Beginning work on V2 of motor and sensor head as V1 wasn't sucessful
+Beginning work on V2 of motor and sensor head as V1 wasn't sucessful.
 
 12/6/2026
 Researched to find errors and inaccuracies in my MT script. 
@@ -95,8 +95,8 @@ Fixed key inaccuracies within the script: eliminating NaNs and 0s in sensor read
 12/9/2026
 
 12/10/2026
-Received the rest of the parts from GT grant
-Reordered ESP32 as part was missing
+Received the rest of the parts from GT grant.
+Reordered ESP32 as part was missing.
 
 12/11/2026
 Set up esp32 connection and began wiring.
