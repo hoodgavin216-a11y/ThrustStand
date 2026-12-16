@@ -114,3 +114,5 @@ Creating new design for head plate.
 Loading CAD models for MPU6050, kg Load Cell, and TCRT5000. 
 Organizing to print at local maker space.
 
+12/15/2026
+Studying for finals, update later
