@@ -116,3 +116,6 @@ Organizing to print at local maker space.
 
 12/15/2026
 Studying for finals, update later
+
+12/16/2026
+cad design blah blah blah
