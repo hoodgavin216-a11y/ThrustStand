@@ -123,8 +123,11 @@ Researched electrical requirements for the sensors.
 Began wiring breadboard, R4, Current sensor, and photo sensor.
 
 12/17/2026
-Wrote test code for aurdino 
+Wrote test code for aurdino R4 to conferm functioallity
+Wrote test code for Current Sensor
 
 12/18/2026
+Designed support stand to hold Load cell--connected to head plate.
 
 12/19/2026
+Printed support stand
