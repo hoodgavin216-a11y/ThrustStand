@@ -115,7 +115,14 @@ Loading CAD models for MPU6050, kg Load Cell, and TCRT5000.
 Organizing to print at local maker space.
 
 12/15/2026
-Studying for finals, update later
+
 
 12/16/2026
-cad design blah blah blah
+Researched electrical requirements for the sensors.
+Began wiring breadboard, R4, Current sensor, and photo sensor.
+
+12/17/2026
+
+12/18/2026
+
+12/19/2026
