@@ -1,4 +1,4 @@
-11/18/2026 (failed to save, restored on 11/19/2026)
+11/18/2026 
 Setup GitHub and began organizing parts list. 
 Started initial designs and contacted Gifted and Talented coordinator to apply for grant (to afford materials). 
 
