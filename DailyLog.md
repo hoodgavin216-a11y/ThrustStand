@@ -115,19 +115,20 @@ Loading CAD models for MPU6050, kg Load Cell, and TCRT5000.
 Organizing to print at local maker space.
 
 12/15/2026
-Fabicated new design of head plate at markerspace
-Learned how to solder for future use on MPU and Load Cell
+Fabicated new design of head plate at markerspace.
+Learned how to solder for future use on MPU and Load Cell.
 
 12/16/2026
 Researched electrical requirements for the sensors.
 Began wiring breadboard, R4, Current sensor, and photo sensor.
 
 12/17/2026
-Wrote test code for aurdino R4 to conferm functioallity
-Wrote test code for Current Sensor
+Wrote test code for aurdino R4 to confirm functionallity.
+Wrote test code for Current Sensor.
 
 12/18/2026
 Designed support stand to hold Load cell--connected to head plate.
 
 12/19/2026
-Printed support stand
+Printed support stand at local markerspace
+Soldered HX711 input and output pin.
