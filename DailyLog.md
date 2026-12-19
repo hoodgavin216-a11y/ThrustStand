@@ -128,7 +128,11 @@ Wrote test code for Current Sensor.
 
 12/18/2026
 Designed support stand to hold Load cell--connected to head plate.
+Soldered MPU sensor.
+Wired MPU sensor to R4.
+Wrote test code for MPU sensor.
 
 12/19/2026
-Printed support stand at local markerspace
+Printed support stand at local markerspace.
 Soldered HX711 input and output pin.
+Wrote test code for Photo sensor.
