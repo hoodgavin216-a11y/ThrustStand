@@ -136,3 +136,8 @@ Wrote test code for MPU sensor.
 Printed support stand at local markerspace.
 Soldered HX711 input and output pin.
 Wrote test code for Photo sensor.
+
+12/20/2026
+Performed tests on the photo, mpu, and current sensors
+Wired load cell to R4
+
