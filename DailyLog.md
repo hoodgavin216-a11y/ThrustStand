@@ -88,7 +88,7 @@ Researched to find errors and inaccuracies in my MT script.
 Also working on key limitations of the script (such as v_0 = 0, or flat disk inaccuracies) for the later write up.
 
 12/7/2026
-Fixed key inaccuracies within the script: eliminating NaNs and 0s in sensor readings, adding log graph, and re-creating density function. (NEED TO DO)
+Fixed key inaccuracies within the script: eliminating NaNs and 0s in sensor readings, adding log graph, and re-creating density function. 
 
 12/8/2026
 
@@ -139,5 +139,5 @@ Wrote test code for Photo sensor.
 
 12/20/2026
 Performed tests on the photo, mpu, and current sensors
-Wired load cell to R4
-
+Wired load cell to R4.
+Finished Colab Script for Momentum Analysis.
