@@ -13,11 +13,3 @@
 | 9 | 120pcs 20cm Jumper wires | [ShillehTek](https://shillehtek.com/products/shillehtek-120pcs-multicolored-dupont-wire) | $6.25 | Wiring |
 | 10 | 2 Pcs 8060 8"×6" Propeller, Gray Nylon, CCW | [Amazon](https://www.amazon.com/FOCMKEAS-Propeller-Control-Quadcopter-Propellers/dp/B0F7LHPY6J/) | $6.89 | Thrust |
 | | **Subtotal** | | **$103.96** | |
-```[cite: 1]
-
-### Quick things I cleaned up
-* **Shortened URLs:** Stripped the long Amazon tracking parameters (`ref=`, `dib=`, `crid=`, etc.) and ShillehTek search parameters (`_pos=`, `_sid=`) while keeping the exact product links intact.
-* **Removed Markdown escapes:** Removed the extra `\` before `$`, `+`, and `#` so they render cleanly on GitHub.
-* **Verified the math:** The 10 line items add up to exactly **$103.96**[cite: 1].
-
-Just click **Add file** → **Create new file** in your `ThrustStand/cad` folder, name it `PARTS_LIST.md`, paste that in, check the **Preview** tab to test the links, and hit **Commit changes**.
