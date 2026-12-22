@@ -54,7 +54,7 @@
 
 ### Block diagram
 
-![Block diagram](docs/images/block_diagram.png)
+![Block diagram](hardware/block_diagram.png)
 
 Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
