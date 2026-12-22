@@ -197,11 +197,11 @@ ThrustStand/
 
 ## Development Log
 
-See [DailyLog.md](DailyLog.md) for the build process, debugging notes, and design decisions.
+See [DailyLog.md](docs/DailyLog.md) for the build process, debugging notes, and design decisions.
 
 ## License
 
-[MIT / choose one] - see [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
 
 ## Acknowledgments
 
