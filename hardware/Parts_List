@@ -1,0 +1,23 @@
+# Thrust Stand — GT Grant Parts List
+
+| # | Part | Link | Price | Role |
+| :---: | :--- | :--- | :---: | :--- |
+| 1 | RC 2212 1000KV motor + 30A ESC + 1045 prop kit | [Amazon](https://www.amazon.com/powerday-Brushless-Controller-Multicopter-Description/dp/B01ACTJAQ8/) | $15.39 | Makes thrust |
+| 2 | BTF-LIGHTING 12V 10A 120W Power Supply Adapter (ETL Listed) | [Amazon](https://www.amazon.com/BTF-LIGHTING-DC12V-Aluminum-Supply-Modules/dp/B01D8FLXJU/) | $26.34 | Bench power |
+| 3 | ESP-WROOM-32 dev board, CP2102, USB-C, pre-soldered | [ShillehTek](https://shillehtek.com/products/esp32-wroom-dev-board-cp2102-usb-c-presoldered) | $8.99 | Controller and data logger |
+| 4 | 5 kg load cell + HX711 kit | [ShillehTek](https://shillehtek.com/products/load-cell-5kg-hx711-arduino-esp32-kit) ([manual](https://shillehtek.com/blogs/shillehtek-product-manuals/load-cell-5kg-hx711-arduino-esp32-kit-manual)) | $9.99 | Thrust sensor |
+| 5 | MPU-6050 (GY-521) IMU, unsoldered | [ShillehTek](https://shillehtek.com/products/shillehtek-mpu-6050-module-gy-521-module-unsoldered-version) | $6.99 | Vibration sensor |
+| 6 | TCRT5000 reflective IR module (digital + analog out) | [Amazon](https://www.amazon.com/DAOKI-TCRT5000-Infrared-Reflective-Photoelectric/dp/B00XT0PBC0/) | $5.49 | RPM sensor |
+| 7 | ACS712 20 A current sensor, 2-pack | [Amazon](https://www.amazon.com/Current-Sensor-ACS712-Module-Arduino/dp/B08R5RBNFK/) | $10.64 | Current sensor |
+| 8 | 830 Point Solderless Breadboard | [ShillehTek](https://shillehtek.com/products/shillehtek-830-point-breadboard-for-arduino-raspberry-pi-esp32-and-other-microcontrollers) | $6.99 | Wiring |
+| 9 | 120pcs 20cm Jumper wires | [ShillehTek](https://shillehtek.com/products/shillehtek-120pcs-multicolored-dupont-wire) | $6.25 | Wiring |
+| 10 | 2 Pcs 8060 8"×6" Propeller, Gray Nylon, CCW | [Amazon](https://www.amazon.com/FOCMKEAS-Propeller-Control-Quadcopter-Propellers/dp/B0F7LHPY6J/) | $6.89 | Thrust |
+| | **Subtotal** | | **$103.96** | |
+```[cite: 1]
+
+### Quick things I cleaned up
+* **Shortened URLs:** Stripped the long Amazon tracking parameters (`ref=`, `dib=`, `crid=`, etc.) and ShillehTek search parameters (`_pos=`, `_sid=`) while keeping the exact product links intact.
+* **Removed Markdown escapes:** Removed the extra `\` before `$`, `+`, and `#` so they render cleanly on GitHub.
+* **Verified the math:** The 10 line items add up to exactly **$103.96**[cite: 1].
+
+Just click **Add file** → **Create new file** in your `ThrustStand/cad` folder, name it `PARTS_LIST.md`, paste that in, check the **Preview** tab to test the links, and hit **Commit changes**.
