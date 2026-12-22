@@ -4,7 +4,7 @@
 | :---: | :--- | :--- | :---: | :--- |
 | 1 | RC 2212 1000KV motor + 30A ESC + 1045 prop kit | [Amazon](https://www.amazon.com/powerday-Brushless-Controller-Multicopter-Description/dp/B01ACTJAQ8/) | $15.39 | Makes thrust |
 | 2 | BTF-LIGHTING 12V 10A 120W Power Supply Adapter (ETL Listed) | [Amazon](https://www.amazon.com/BTF-LIGHTING-DC12V-Aluminum-Supply-Modules/dp/B01D8FLXJU/) | $26.34 | Bench power |
-| 3 | ESP-WROOM-32 dev board, CP2102, USB-C, pre-soldered | [ShillehTek](https://shillehtek.com/products/esp32-wroom-dev-board-cp2102-usb-c-presoldered) | $8.99 | Controller and data logger |
+| 3 | Arduino UNO R4 Minima | [Amazon](https://www.amazon.com/dp/B0C78K4CD4?plpRedirect=mhFallback&ref=clp_hp_h_pc) | $19.99 | Controller and data logger |
 | 4 | 5 kg load cell + HX711 kit | [ShillehTek](https://shillehtek.com/products/load-cell-5kg-hx711-arduino-esp32-kit) ([manual](https://shillehtek.com/blogs/shillehtek-product-manuals/load-cell-5kg-hx711-arduino-esp32-kit-manual)) | $9.99 | Thrust sensor |
 | 5 | MPU-6050 (GY-521) IMU, unsoldered | [ShillehTek](https://shillehtek.com/products/shillehtek-mpu-6050-module-gy-521-module-unsoldered-version) | $6.99 | Vibration sensor |
 | 6 | TCRT5000 reflective IR module (digital + analog out) | [Amazon](https://www.amazon.com/DAOKI-TCRT5000-Infrared-Reflective-Photoelectric/dp/B00XT0PBC0/) | $5.49 | RPM sensor |
