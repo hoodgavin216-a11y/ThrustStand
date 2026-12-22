@@ -144,3 +144,4 @@ Finished Colab Script for Momentum Analysis.
 
 12/21/2026
 Created block diagram for wiring.
+Started work on write-up section.
