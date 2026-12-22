@@ -141,3 +141,6 @@ Wrote test code for Photo sensor.
 Performed tests on the photo, mpu, and current sensors
 Wired load cell to R4.
 Finished Colab Script for Momentum Analysis.
+
+12/21/2026
+Created block diagram for wiring.
