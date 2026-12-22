@@ -148,4 +148,5 @@ Started work on write-up section.
 
 12/22/2026
 Bought 3M bolts for assembly.
+Assembled Thrust Stand. 
 
