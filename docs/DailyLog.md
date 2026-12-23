@@ -34,7 +34,7 @@ Researched specifications for motor, loadcell, and MPU sensor.
 Designed and fabricated Motor/Sensor head plate at local makerspace.
 
 11/25/2026
-Missing, update later
+Learned what matplotlib is, and how to use it for the project.
 
 11/26/2026
 Learned and practiced with Google Colab, an open source platform for data analysis, not dissimilar to matplotlib.
