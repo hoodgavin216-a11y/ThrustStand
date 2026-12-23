@@ -148,5 +148,9 @@ Started work on write-up section.
 
 12/22/2026
 Bought 3M bolts for assembly.
+Updated ReadMe and overaching github orgnization.
 Assembled Thrust Stand. 
+Wrote script for testing load cell.
+Wrote script for testing Motor.
+Ran tests on motor and load cell.
 
