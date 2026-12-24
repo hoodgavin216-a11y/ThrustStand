@@ -154,3 +154,10 @@ Wrote script for testing load cell.
 Wrote script for testing Motor.
 Ran tests on motor and load cell.
 
+12/23/2026
+Connected Current sensor using higher gauge wire.
+Tared Loadcell and found calibration number.
+Wrote final sketch for the thruststand.
+Updated final sketch because of error in RPM/IR sensor readings.
+Ran safety tests without prop.
+Ran Tests 1 and 2 of throttle at 20 through 50 percent.
