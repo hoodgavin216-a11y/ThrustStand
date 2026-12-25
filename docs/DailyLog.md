@@ -161,3 +161,14 @@ Wrote final sketch for the thruststand.
 Updated final sketch because of error in RPM/IR sensor readings.
 Ran safety tests without prop.
 Ran Tests 1 and 2 of throttle at 20 through 50 percent.
+
+12/24/2026
+Found another error in RMP readings.
+Fixed sensor, ran tests 1-4 at 20, 30,40, and 50 percent throttle at ten sec intervals.
+Found small non-motor vibration in stand (would ruin FFT)
+Fixed vibration.
+Ran Vibration tests 1-5 at 0, 20, 30, 40, and 50 percent throttle.
+Transferred data from serial monitor to VS Code.
+Cleaned Data.
+Changed plain text files to CSVs for FFT and momentum analysis. 
+
