@@ -8,7 +8,7 @@
 **Highlights**
 
 - Measures thrust (g), current (A), power (W), RPM, and vibration (IMU) simultaneously
-- Total build cost: **$[]**
+- Total build cost: **$[114.96]**
 - Arduino-based data acquisition with a Python/Colab analysis pipeline
 - Calibrated against known masses; measurement uncertainty documented below
 
@@ -34,7 +34,7 @@
 
 ## Objective
 
-[2-4 sentences. What problem does this solve? What questions can the stand answer (e.g., "How efficient is motor X with prop Y at throttle Z?")? Why build it instead of buying one?]
+Selecting the right brushless motor and propeller pairing usually means trusting optimistic manufacturer spec sheets or buying expensive commercial test stands. This project provides a low-cost ($114.96), open-source alternative built around an Arduino Uno R4 that simultaneously measures thrust, current, power draw, RPM, and vibration. With calibrated sensors and a Python/Google Colab analysis pipeline, it answers practical sizing questions—such as how much thrust a given motor/prop produces at a specific throttle, its true propulsive efficiency (g/W), and where mechanical vibration peaks—using repeatable, logged data.
 
 ## Results
 
