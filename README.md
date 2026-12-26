@@ -47,7 +47,7 @@ Selecting the correct motor and propeller pairing depends heavily on the specifi
 ![Thrust vs throttle](analysis/results/momentum/Momentum_Analysis_IMAGE.png)
 ![Vibration spectrum](analysis/results/vibration/0-50_FFT_IMAGE.png)
 
-**Key findings:** [2-3 bullets: what the data shows, and how it compares to manufacturer specs or momentum theory.]
+**Key findings:** 
 - **Repeatable thrust curve:** Across all four runs, thrust scaled smoothly and consistently from ~0.39 N at 20% throttle to ~1.18 N (120.73 g) at 50% throttle with very low run-to-run variance.
 - **Efficiency improves with load:** Overall propulsive efficiency increased from ~8.8% at 20% throttle to ~12.5% at 50% throttle, peaking at the top of the tested range.
 - **Strong momentum-theory agreement:** Ideal aerodynamic power plots linearly against $T^{3/2}$ as predicted by actuator disk theory, while the gap between ~40 W electrical input and ~5 W ideal power at 50% throttle highlights combined motor, ESC, and propeller losses.
