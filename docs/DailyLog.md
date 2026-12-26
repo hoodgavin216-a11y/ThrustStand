@@ -172,3 +172,10 @@ Transferred data from serial monitor to VS Code.
 Cleaned Data.
 Changed plain text files to CSVs for FFT and momentum analysis. 
 
+12/25/2026
+Completed analysis for vibration.
+Completed analysis for momentum.
+Updated both scripts to generate representative images.
+Exported images and summary CSVs for momentum and vibration.
+Updated parts list.
+Updated readme.
