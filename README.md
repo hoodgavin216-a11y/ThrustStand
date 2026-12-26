@@ -1,14 +1,14 @@
 # ThrustStand
 
-> Low-cost instrumented thrust and vibration test stand for small brushless motor / propeller combinations. Measures thrust, current and power draw, prop RPM, and vibration, then computes propulsive efficiency with python.
+> Low-cost instrumented thrust and vibration test stand for small brushless motor / propeller combinations. Measures thrust, current and power draw, prop RPM, and vibration, then computes propulsive efficiency with python in google colab.
 
 ![Stand running](docs/images/hero.jpg)
 <!-- Replace with a photo or short GIF of the stand with the prop spinning -->
 
 **Highlights**
 
-- Measures [thrust (g), current (A), power (W), RPM, vibration (IMU)] simultaneously
-- Total build cost: **$[XX]**
+- Measures thrust (g), current (A), power (W), RPM, and vibration (IMU) simultaneously
+- Total build cost: **$[]**
 - Arduino-based data acquisition with a Python/Colab analysis pipeline
 - Calibrated against known masses; measurement uncertainty documented below
 
