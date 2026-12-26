@@ -44,9 +44,8 @@ Selecting the correct motor and propeller pairing depends heavily on the specifi
 |------|--------------|----------------|------------------|------------------|
 | 1    | [2306 2400KV / 5x4.3x3 ]          | [120.73291]            | [3.39646 ]              | [0.12504 ]              |
 
-![Thrust vs throttle](docs/images/thrust_vs_throttle.png)
-![Thrust vs current](docs/images/thrust_vs_current.png)
-![Vibration spectrum](docs/images/vibration_fft.png)
+![Thrust vs throttle](analysis/results/momentum/Momentum_Analysis_IMAGE.png)
+![Vibration spectrum](analysis/results/vibration/0-50_FFT_IMAGE.png)
 
 **Key findings:** [2-3 bullets: what the data shows, and how it compares to manufacturer specs or momentum theory.]
 
