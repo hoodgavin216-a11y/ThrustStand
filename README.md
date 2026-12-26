@@ -34,7 +34,7 @@
 
 ## Objective
 
-Selecting the right brushless motor and propeller pairing usually means trusting optimistic manufacturer spec sheets or buying expensive commercial test stands. This project provides a low-cost ($114.96), open-source alternative built around an Arduino Uno R4 that simultaneously measures thrust, current, power draw, RPM, and vibration. With calibrated sensors and a Python/Google Colab analysis pipeline, it answers practical sizing questions—such as how much thrust a given motor/prop produces at a specific throttle, its true propulsive efficiency (g/W), and where mechanical vibration peaks—using repeatable, logged data.
+Selecting the correct motor and propeller pairing depends heavily on the specifications of the motor and the propeller, and how well they work together. This poses an issue: what to do if manufacture specs are missing, overly optimistic, or incompatible for a specific pairing? A thrust stand solves this issue by allowing the user to run precise tests on their specific pairing; however, many commercial test stands are in the range of hundreds, if not thousands of dollars. This project provides a low-cost ($114.96), open-source alternative built around an Arduino Uno R4 that simultaneously measures thrust, current, power draw, RPM, and vibration. In combination with Python analysis ran in Google Colab, it answers practical sizing questions—such as how much thrust a given motor/prop produces at a specific throttle, its true propulsive efficiency (g/W), and where mechanical vibration peaks—using personal and repeatable data.
 
 ## Results
 
@@ -42,7 +42,7 @@ Selecting the right brushless motor and propeller pairing usually means trusting
 
 | Test | Motor / Prop | Max Thrust (g) | Peak Current (A) | Efficiency (g/W) |
 |------|--------------|----------------|------------------|------------------|
-| 1    | [ ]          | [ ]            | [ ]              | [ ]              |
+| 1    | [2306 2400KV / 5x4.3x3 ]          | [ ]            | [ ]              | [ ]              |
 
 ![Thrust vs throttle](docs/images/thrust_vs_throttle.png)
 ![Thrust vs current](docs/images/thrust_vs_current.png)
