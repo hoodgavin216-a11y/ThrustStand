@@ -11,7 +11,7 @@
 | 7 | ACS712 20 A current sensor, 2-pack | [Amazon](https://www.amazon.com/Current-Sensor-ACS712-Module-Arduino/dp/B08R5RBNFK/) | $10.64 | Current sensor |
 | 8 | 830 Point Solderless Breadboard | [ShillehTek](https://shillehtek.com/products/shillehtek-830-point-breadboard-for-arduino-raspberry-pi-esp32-and-other-microcontrollers) | $6.99 | Wiring |
 | 9 | 120pcs 20cm Jumper wires | [ShillehTek](https://shillehtek.com/products/shillehtek-120pcs-multicolored-dupont-wire) | $6.25 | Wiring |
-| 10 | 2 Pcs 8060 8"×6" Propeller, Gray Nylon, CCW | [Amazon](https://www.amazon.com/FOCMKEAS-Propeller-Control-Quadcopter-Propellers/dp/B0F7LHPY6J/) | $6.89 | Thrust 
+| 10 | 2 Pcs 8060 8"×6" Propeller, Gray Nylon, CCW | [Amazon](https://www.amazon.com/FOCMKEAS-Propeller-Control-Quadcopter-Propellers/dp/B0F7LHPY6J/) | $6.89 | Thrust |
 | 10 | 2 Pcs 8060 8"×6" Propeller, Gray Nylon, CCW | [Amazon](https://www.amazon.com/FOCMKEAS-Propeller-Control-Quadcopter-Propellers/dp/B0F7LHPY6J/) | $6.89 | Thrust 
 |
 | | **Subtotal** | | **$103.96** | |
