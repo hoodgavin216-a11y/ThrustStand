@@ -54,7 +54,7 @@ Selecting the correct motor and propeller pairing depends heavily on the specifi
 
 ### Block diagram
 
-![Block diagram](hardware/block_diagram.png)
+![Block diagram](hardware/wiring_block_diagram.png)
 
 Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
