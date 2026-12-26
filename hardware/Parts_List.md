@@ -13,4 +13,4 @@
 | 9 | 120pcs 20cm Jumper wires | [ShillehTek](https://shillehtek.com/products/shillehtek-120pcs-multicolored-dupont-wire) | $6.25 | Wiring |
 | 10 | 2 Pcs 8060 8"×6" Propeller, Gray Nylon, CCW | [Amazon](https://www.amazon.com/FOCMKEAS-Propeller-Control-Quadcopter-Propellers/dp/B0F7LHPY6J/) | $6.89 | Thrust |
 | 11 | 461Pcs M3 Socket Head Cap Screws Metric Assortment | [Amazon](https://www.amazon.com/461Pcs-Socket-Head-Screws-Metric/dp/B0FGJ9FRGQ/) | $0.00 | Mounting hardware (on hand) |
-| | **Subtotal** | | **$97.07** | |
+| | **Subtotal** | | **$114.96** | |
