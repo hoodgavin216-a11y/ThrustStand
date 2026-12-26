@@ -42,7 +42,7 @@ Selecting the correct motor and propeller pairing depends heavily on the specifi
 
 | Test | Motor / Prop | Max Thrust (g) | Peak Current (A) | Efficiency (g/W) |
 |------|--------------|----------------|------------------|------------------|
-| 1    | [2306 2400KV / 5x4.3x3 ]          | [ ]            | [ ]              | [ ]              |
+| 1    | [2306 2400KV / 5x4.3x3 ]          | [120.73291]            | [3.39646 ]              | [0.12504 ]              |
 
 ![Thrust vs throttle](docs/images/thrust_vs_throttle.png)
 ![Thrust vs current](docs/images/thrust_vs_current.png)
