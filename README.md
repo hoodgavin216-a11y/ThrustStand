@@ -118,6 +118,7 @@ Individual test sketches live in `firmware/tests/`:
 - `test_current/` - ACS712
 - `test_rpm/` - TCRT5000
 - `test_imu/` - MPU-6050
+- `test_load_cell` - Load_Cell + HX711
 
 <details>
 <summary>Full wiring photos</summary>
