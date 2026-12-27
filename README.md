@@ -128,12 +128,16 @@ Individual test sketches live in `firmware/tests/`:
 
 ## Calibration
 
-| Sensor | Method | Result |
-|--------|--------|--------|
-| Load cell | Known masses at [ ] points | Scale factor [ ], linearity error [ ] |
-| ACS712 | Zero-current offset, then known load | Offset [ ], sensitivity [ ] |
-| IMU | Static bias measurement | Bias [ ] |
-| RPM | Cross-check against [phone tachometer / strobe] | Error [ ]% |
+## Calibration
+
+Before logging test runs, each sensor is calibrated using the constants and serial commands in `firmware/operating_script.ino`:
+
+| Sensor | Parameter / Constant | Value | Method |
+| :--- | :--- | :--- | :--- |
+| **HX711 + Load Cell** | `countsPerGram` | `-360.602` | Automatically tared in `setup()` (`scale.tare(20)`) and re-zeroed via the `tare` command (motor stopped). Set counts-per-gram with `cal <value>` against a known reference mass. |
+| **ACS712 (20 A)** | `currentZero` / Sensitivity | Auto-measured (`~2.5 V` / `2048` default) / `0.100` V/A | Measured automatically in `setup()` by averaging 1,000 samples at 0 A (12-bit ADC, `0–4095`), and re-zeroed via the `zero` command when the motor is stopped. Uses `100 mV/A` sensitivity for the 20 A sensor. |
+| **TCRT5000 (IR RPM)** | `PULSES_PER_REV` / Debounce | `1` / `1500` µs | Counts 1 piece of reflective/dark tape per revolution on the motor bell using a falling-edge interrupt on `D2`, ignoring edge flicker shorter than `1500` µs. |
+| **MPU-6050 (IMU)** | Range & scaling (`0x68`) | Accel `±8 g` (`4096.0` LSB/g), Gyro `±500 °/s` (`65.5` LSB/°/s) | Configured with the widest digital filter (`0x1A = 0x00`, ~260 Hz accel) and sampled at `1000 Hz` (`VIB_SAMPLES = 1000`, `VIB_PERIOD_US = 1000`) during `vib` bursts. |
 
 **Measurement uncertainty:** [State overall thrust, current, and RPM uncertainty and how you estimated it.]
 
