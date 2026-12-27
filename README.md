@@ -8,7 +8,7 @@
 **Highlights**
 
 - Measures thrust (g), current (A), power (W), RPM, and vibration (IMU) simultaneously
-- Total build cost: **$[114.96]**
+- Total build cost: **$114.96**
 - Arduino-based data acquisition with a Python/Colab analysis pipeline
 - Calibrated against known masses; measurement uncertainty documented below
 
