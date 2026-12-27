@@ -62,9 +62,9 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
 ### Mechanical
 
-- [Frame / mounting approach and materials]
-- [Why the thrust axis is oriented the way it is (e.g., horizontal to limit ground effect)]
-- [Load cell mounting and how thrust is transferred to it]
+- Used 3D printed support structure bolted to plywood base to provide support to motor: Plywood -> Support Structure Print -> Loadcell -> Head Plate -> Motor
+- Thrust Stand is oriented vertically--the motor is parallel to the ground--in order to avoid ground effect: when a nearby surface interferes with the propeller's airflow, either restricting air intake or exhaust.
+- - **Thrust transfer:** The motor mounts to the head plate, which bolts directly to the free end of the load cell; thrust pushes or pulls straight along the load cell's sensing axis into the fixed 3D-printed support structure and plywood base, producing bending strain measured by the HX711.
 
 ![CAD render](docs/images/cad.png)
 
@@ -86,9 +86,9 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
 ## Firmware
 
-- **Sampling rate and loop structure:** Runs a continuous non-blocking acquisition loop using `millis()` (e.g., ~[X] Hz) that reads the ACS712 current sensor (`A0`), MPU-6050 IMU (`A4/A5` over I2C), and HX711 load cell (`D6/D7`) while driving the ESC PWM throttle command on `D9`.
-- **RPM calculation:** Uses a hardware interrupt on `D2` triggered by the TCRT5000 reflective IR sensor to count blade passes over a fixed window (or measure time between pulses with `micros()`), converting counts to RPM based on the number of propeller blades.
-- **Serial output format:** Streams comma-separated rows over USB serial for direct CSV logging in the format:
+- **Sampling rate and loop structure:** Runs a continuous non-blocking loop using `millis()` (e.g., ~[X] Hz) that reads the ACS712 current sensor (`A0`), MPU-6050 IMU (`A4/A5` over I2C), and HX711 load cell (`D6/D7`) while driving the ESC PWM throttle command on `D9`.
+- **RPM calculation:** Uses a hardware interrupt on `D2` triggered by the TCRT5000 reflective IR sensor to count blade passes over a fixed window (or measure time between pulses with `micros()`), converting counts to RPM based on the passes of the black mark on the motor. 
+- **Serial output format:** Streams comma-separated rows over USB serial for an easy reformatting into a CSV in the format of:
   `timestamp_ms, throttle, thrust_g, current_A, rpm, ax, ay, az`
 
 ## Bill of Materials
