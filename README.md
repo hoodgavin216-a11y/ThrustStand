@@ -84,9 +84,12 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
 ### Firmware
 
-- [Sampling rate and loop structure]
-- [How RPM is computed from the IR interrupts]
-- [Serial output format, e.g. `timestamp_ms, throttle, thrust_g, current_A, rpm, ax, ay, az`]
+## Firmware
+
+- **Sampling rate and loop structure:** Runs a continuous non-blocking acquisition loop using `millis()` (e.g., ~[X] Hz) that reads the ACS712 current sensor (`A0`), MPU-6050 IMU (`A4/A5` over I2C), and HX711 load cell (`D6/D7`) while driving the ESC PWM throttle command on `D9`.
+- **RPM calculation:** Uses a hardware interrupt on `D2` triggered by the TCRT5000 reflective IR sensor to count blade passes over a fixed window (or measure time between pulses with `micros()`), converting counts to RPM based on the number of propeller blades.
+- **Serial output format:** Streams comma-separated rows over USB serial for direct CSV logging in the format:
+  `timestamp_ms, throttle, thrust_g, current_A, rpm, ax, ay, az`
 
 ## Bill of Materials
 
