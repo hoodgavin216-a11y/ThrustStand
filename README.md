@@ -152,10 +152,10 @@ git clone https://github.com/[user]/ThrustStand.git
 cd ThrustStand
 ```
 
-1. Open `firmware/thrust_stand/thrust_stand.ino` and upload to the Arduino.
-2. Open the serial monitor at [baud] baud and confirm you see: `[expected sample output]`.
-3. Run a throttle sweep: [exact steps / commands].
-4. Save the log as `data/run_001.csv`.
+1. Open `firmware/operating_script.ino` and upload to the Arduino.
+2. Open the serial monitor at [115200] baud and confirm you see: `[expected sample output]`.
+3. Run a throttle sweep: send `zero`, then `tare`, wait for message `tared`, plug in bench power, wait for esc beeps, send `arm`, and then send some number 1 through 100 as many times as needed. If another number is not sent within 15 seconds the motor will automatically shut of and de-arm. Send `x` to stop the motor. At any point, send `log` to begin logging data in the serial monitor, and send `stoplog` to end logging. 
+4. Save the log as `data/run_001.csv` in a csv or plain text file. 
 
 ## Data Analysis
 
