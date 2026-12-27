@@ -66,7 +66,7 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 - Thrust Stand is oriented vertically--the motor is parallel to the ground--in order to avoid ground effect: when a nearby surface interferes with the propeller's airflow, either restricting air intake or exhaust.
 - - **Thrust transfer:** The motor mounts to the head plate, which bolts directly to the free end of the load cell; thrust pushes or pulls straight along the load cell's sensing axis into the fixed 3D-printed support structure and plywood base, producing bending strain measured by the HX711.
 
-![CAD render](docs/images/cad.png)
+![CAD render](cad/print/cad.png)
 
 ### Electrical
 
@@ -81,8 +81,6 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 | ESC signal | Throttle command | D9 | PWM |
 
 **Power path:** [12 V supply -> ACS712 -> ESC -> motor; Arduino powered over USB. Note grounding and any decoupling you added.]
-
-### Firmware
 
 ## Firmware
 
