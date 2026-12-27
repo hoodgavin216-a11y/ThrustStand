@@ -109,9 +109,13 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
 ## Build and Wiring
 
-1. [Mechanical assembly steps, with photos]
-2. [Wire each sensor, and test each with its own sketch first]
-3. [Final integration]
+1. **Mechanical assembly:** Bolt the 3D-printed support structure to the plywood base, mount the 5 kg load cell horizontally as a cantilever, and attach the head plate and RC 2212 1000KV motor using M3 socket head cap screws. Place a single piece of reflective/dark tape on the motor bell for the RPM sensor, and mount the MPU-6050 firmly near the motor mount to capture vibration along with the RPM sensor parallel to the ground 1-3 mm away from the rotating side of the motor.
+2. **Wire and test each sensor individually:** Connect one sensor at a time on the breadboard and verify it using its matching sketch in `firmware/tests/` before moving to full integration:
+   - **ACS712 (20 A):** `VCC` → `5V`, `GND` → `GND`, `OUT` → `A0` (wired in series on the `+12V` line to the ESC) — test with `test_current/`
+   - **TCRT5000 (IR RPM):** `VCC` → `5V`, `GND` → `GND`, `D0` → `D2` — test with `test_rpm.ino`
+   - **MPU-6050 (IMU):** `VCC` → `3.3V`, `GND` → `GND`, `SDA` → `A4`, `SCL` → `A5` (I2C address `0x68`) — test with `test_imu.ino`
+   - **HX711 + Load Cell:** `VCC` → `5V`, `GND` → `GND`, `DT` → `D6`, `SCK` → `D7` — test with `test_load_cell.ino`
+3. **Final integration:** Connect the ESC signal wire to `D9` and ESC ground to Arduino `GND` (**leave the ESC red +5V BEC wire disconnected** since the Arduino is powered over USB). Confirm all grounds are shared, then upload `firmware/operating_script.ino` and open the Serial Monitor at **115200 baud** (`Newline` line ending, timestamps off).
 
 Individual test sketches live in `firmware/tests/`:
 
@@ -120,12 +124,7 @@ Individual test sketches live in `firmware/tests/`:
 - `test_imu/` - MPU-6050
 - `test_load_cell` - Load_Cell + HX711
 
-<details>
-<summary>Full wiring photos</summary>
-
 ![Wiring](docs/images/wiring.jpg)
-
-</details>
 
 ## Calibration
 
