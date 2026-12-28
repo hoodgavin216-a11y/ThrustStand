@@ -156,9 +156,9 @@ cd ThrustStand
 
 1.1. Open `firmware/operating_script.ino` and upload it to the Arduino Uno R4 Minima.
 2. Open the Serial Monitor at **115200 baud** (`Newline` line ending, timestamps **OFF**) and confirm you see: 
-   # Current zero` (volts, expect about 2.5): 2.500
-   # armed=0 max=60 countsPerGram=-360.602
-   # ready
+   ``# Current zero` (volts, expect about 2.5): 2.500``
+   ``# armed=0 max=60 countsPerGram=-360.602``
+   ``# ready``
 
 3. Run a throttle sweep: send `zero`, then `tare`, wait for message `tared`, plug in bench power, wait for esc beeps, send `arm`, and then send some number 1 through 100 as many times as needed (motor power is capped at 60 by default, adjust by `max= ` followed by some number). If another number is not sent within 15 seconds the motor will automatically shut of and de-arm. Send `x` to stop the motor. At any point, send `log` to begin logging data in the serial monitor, and send `stoplog` to end logging. 
 4. Save the log as `data/run_001.csv` in a csv or plain text file. 
