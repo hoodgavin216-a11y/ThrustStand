@@ -144,19 +144,23 @@ Before logging test runs, each sensor is calibrated using the constants and seri
 
 ### Prerequisites
 
-- Arduino IDE [version] with libraries: `HX711` [version], `MPU6050` [version]
-- Python [version] with `pandas`, `numpy`, `matplotlib`
+- **Arduino IDE** 2.x with the **HX711** library (by Bogdan Necula) installed
+- **Python 3.x** (or Google Colab) with `pandas`, `numpy`, and `matplotlib`
 
 ### Run a test
 
 ```bash
-git clone https://github.com/[user]/ThrustStand.git
+git clone https://github.com/hoodgavin216-a11y/ThrustStand.git
 cd ThrustStand
 ```
 
-1. Open `firmware/operating_script.ino` and upload to the Arduino.
-2. Open the serial monitor at [115200] baud and confirm you see: `[expected sample output]`.
-3. Run a throttle sweep: send `zero`, then `tare`, wait for message `tared`, plug in bench power, wait for esc beeps, send `arm`, and then send some number 1 through 100 as many times as needed. If another number is not sent within 15 seconds the motor will automatically shut of and de-arm. Send `x` to stop the motor. At any point, send `log` to begin logging data in the serial monitor, and send `stoplog` to end logging. 
+1.1. Open `firmware/operating_script.ino` and upload it to the Arduino Uno R4 Minima.
+2. Open the Serial Monitor at **115200 baud** (`Newline` line ending, timestamps **OFF**) and confirm you see: 
+   # Current zero` (volts, expect about 2.5): 2.500
+   # armed=0 max=60 countsPerGram=-360.602
+   # ready
+
+3. Run a throttle sweep: send `zero`, then `tare`, wait for message `tared`, plug in bench power, wait for esc beeps, send `arm`, and then send some number 1 through 100 as many times as needed (motor power is capped at 60 by default, adjust by `max= ` followed by some number). If another number is not sent within 15 seconds the motor will automatically shut of and de-arm. Send `x` to stop the motor. At any point, send `log` to begin logging data in the serial monitor, and send `stoplog` to end logging. 
 4. Save the log as `data/run_001.csv` in a csv or plain text file. 
 
 ## Data Analysis
