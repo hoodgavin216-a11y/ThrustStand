@@ -244,4 +244,8 @@ See [LICENSE](LICENSE).
 
 ## Acknowledgments
 
-[Credit libraries, tutorials, datasheets, and anyone who helped.]
+Thank you to:
+- Ms. Segasser
+- Mrs. Marx
+- Ms. Artzer
+- Indently on Youtube
