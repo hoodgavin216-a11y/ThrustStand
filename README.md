@@ -154,7 +154,7 @@ git clone https://github.com/hoodgavin216-a11y/ThrustStand.git
 cd ThrustStand
 ```
 
-1.Open `firmware/operating_script.ino` and upload it to the Arduino Uno R4 Minima.
+1. Open `firmware/operating_script.ino` and upload it to the Arduino Uno R4 Minima.
 2. Open the Serial Monitor at **115200 baud** (`Newline` line ending, timestamps **OFF**) and confirm you see: 
    ``# Current zero` (volts, expect about 2.5): 2.500``
    ``# armed=0 max=60 countsPerGram=-360.602``
