@@ -164,13 +164,17 @@ cd ThrustStand
 
 ## Data Analysis
 
-Analysis runs in Google Colab: [Open the notebook](link)
+Analysis runs in Google Colab: [Open the notebook](https://colab.research.google.com/)
 
 1. Upload your CSV or paste its URL into the setup cell.
 2. Map columns and set parameters (prop diameter, air density).
 3. Run all cells to produce thrust, efficiency, and momentum-theory comparisons.
 
-[Briefly describe the momentum-theory comparison and what ideal vs. measured efficiency tells you.]
+The notebook compares measured electrical input power ($P_{\text{elec}} = V \cdot I$) against the **ideal aerodynamic power** predicted by actuator disk momentum theory:
+
+$$P_{\text{ideal}} = \frac{T^{3/2}}{\sqrt{2 \rho A}}$$
+
+where $T$ is thrust (N), $\rho$ is air density (kg/m³), and $A$ is the propeller disk area (m²). Plotting $P_{\text{ideal}}$ against $T^{3/2}$ checks whether the stand's thrust readings follow the expected $T^{3/2}$ scaling law, while the ratio $\eta = P_{\text{ideal}} / P_{\text{elec}}$ (**ideal vs. measured efficiency**) quantifies how much electrical power is actually converted into useful hover thrust versus lost to propeller drag/tip vortices, motor copper and iron losses, and ESC switching inefficiency.
 
 ## Safety
 
@@ -185,7 +189,7 @@ Analysis runs in Google Colab: [Open the notebook](link)
 
 **Known limitations**
 
-- HX711 drift over [time]; mitigated by [re-zeroing].
+- HX711 drift over time; mitigated by re-zeroing.
 - ESC switching noise coupling into the current sensor
 - Prop wash affecting the load cell reading
 - Vibration coupling between motor and frame
@@ -193,20 +197,40 @@ Analysis runs in Google Colab: [Open the notebook](link)
 **Future work**
 
 - [ ] [Add voltage sensing for true electrical power]
+- [ ] [Revise momentum theory script to include non-uniform inflow, viscous losses, and slipstream contraction]
 - [ ] [Thermal monitoring]
 - [ ] [Automated throttle sweep]
+- [ ] [Upgrade HX711 to CS1237 for faster readings (0.78 ms instead of 12.5 ms)]
 
 ## Repository Structure
 
 ```
 ThrustStand/
+├── analysis/
+│   ├── results/                # analysis outputs, plots, and summaries
+│   ├── scripts/                # Python / Colab notebooks
+│   └── OverviewAnalysis
+├── cad/
+│   ├── print/                  # printable STL/3MF files
+│   ├── source/                 # source CAD files
+│   └── .OverviewCad
+├── data/
+│   ├── full_stand_test/        # full test run CSV logs
+│   ├── setup/                  # setup and calibration data
+│   ├── vibration_test/         # vibration test logs
+│   └── read
+├── docs/
+│   ├── DailyLog.md             # development log
+│   └── OverviewDocs
 ├── firmware/
-│   ├── thrust_stand/      # main sketch
-│   └── tests/             # per-sensor test sketches
-├── analysis/              # Python / Colab notebooks
-├── data/                  # sample CSV logs
-├── docs/images/           # photos, plots, diagrams
-├── DailyLog.md            # development log
+│   ├── tests/                  # per-sensor test sketches
+│   ├── OverviewFirmware
+│   └── operating_script.ino    # main acquisition & control sketch
+├── hardware/
+│   ├── parts_list.md           # bill of materials
+│   ├── read
+│   └── wiring_block_diagram.png
+├── LICENSE
 └── README.md
 ```
 
