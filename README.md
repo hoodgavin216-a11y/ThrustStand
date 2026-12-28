@@ -128,8 +128,6 @@ Individual test sketches live in `firmware/tests/`:
 
 ## Calibration
 
-## Calibration
-
 Before logging test runs, each sensor is calibrated using the constants and serial commands in `firmware/operating_script.ino`:
 
 | Sensor | Parameter / Constant | Value | Method |
@@ -139,8 +137,12 @@ Before logging test runs, each sensor is calibrated using the constants and seri
 | **TCRT5000 (IR RPM)** | `PULSES_PER_REV` / Debounce | `1` / `1500` µs | Counts 1 piece of reflective/dark tape per revolution on the motor bell using a falling-edge interrupt on `D2`, ignoring edge flicker shorter than `1500` µs. |
 | **MPU-6050 (IMU)** | Range & scaling (`0x68`) | Accel `±8 g` (`4096.0` LSB/g), Gyro `±500 °/s` (`65.5` LSB/°/s) | Configured with the widest digital filter (`0x1A = 0x00`, ~260 Hz accel) and sampled at `1000 Hz` (`VIB_SAMPLES = 1000`, `VIB_PERIOD_US = 1000`) during `vib` bursts. |
 
-**Measurement uncertainty:** [State overall thrust, current, and RPM uncertainty and how you estimated it.]
-
+*Measurement uncertainty:* Uncertainty estimates are based on sensor resolution, averaging/sampling settings, and datasheet/environmental error sources:
+- **Thrust (HX711 + 5 kg load cell):** Resolution is ~0.003 g/count (`1 / 360.602`), logged to `0.1 g`, with practical uncertainty dominated by thermal drift, hysteresis, and vibration/prop-wash coupling (~`±[X] g` — verify by hanging a known mass repeatedly and taking the standard deviation).
+- **Current (ACS712 20 A):** At 12-bit ADC resolution (`5.0 V / 4095`) and `100 mV/A` sensitivity, the single-step resolution is **~0.012 A** (`12.2 mA`). Readings average 50 samples (`0.01 A` display), with practical uncertainty dominated by ESC switching noise and zero-drift (~`±[X] A`).
+- **RPM (TCRT5000 IR):** Using `PULSES_PER_REV = 1` over a **≥200 ms** window with a `1500 µs` debounce filter, microsecond timing resolution is well under 1% at typical speeds; dominant error comes from tape-edge jitter and missed/double-triggered pulses under vibration (caps cleanly below ~40,000 RPM).
+- **Vibration (MPU-6050):** Accel resolution is `1 / 4096.0 g` (`±0.00024 g/LSB`) at `±8 g` range, and gyro resolution is `1 / 65.5 °/s` (`±0.015 °/s/LSB`). During `vib` bursts (`1000 Hz` sample rate, `1 s` window), the FFT frequency resolution is **1 Hz** with a Nyquist limit of **500 Hz** (hardware LPF set to ~260 Hz accel bandwidth).
+  
 ## Quickstart
 
 ### Prerequisites
