@@ -1,1 +1,8 @@
+# CAD Overview
 
+This folder contains the mechanical design files for the thrust stand's 3D-printed structural components and mounting hardware (designed in Autodesk Fusion).
+
+## Structure
+
+- **`source/`** — Editable CAD source files for modifying the support structure, load cell mount, and motor head plate.
+- **`print/`** — Exported mesh files (STL/3MF) ready for slicing and 3D printing.
