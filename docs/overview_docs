@@ -1,0 +1,8 @@
+# Docs Overview
+
+This folder contains the project's documentation and ongoing build notes for the thrust stand.
+
+## Contents
+
+- **`DailyLog.md`** — Chronological development log tracking hardware assembly, wiring, calibration, software updates, and test runs.
+- **`OverviewDocs`** — This overview file summarizing the contents of `docs/`.
