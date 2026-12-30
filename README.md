@@ -2,7 +2,7 @@
 
 > Low-cost instrumented thrust and vibration test stand for small brushless motor / propeller combinations. Measures thrust, current and power draw, prop RPM, and vibration, then computes propulsive efficiency with python in google colab.
 
-![Stand running](docs/images/hero.jpg)
+![Stand running](docs/running_stand.jpeg)
 <!-- Replace with a photo or short GIF of the stand with the prop spinning -->
 
 **Highlights**
