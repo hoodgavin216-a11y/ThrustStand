@@ -1,2 +1,8 @@
-Firmware holds all code versions ulitized for this project. 
-That includes the beginning foundations--ei experimenting with each chip and the esp 32 for real data and values--and the final firmware used for the project.
+# Firmware Overview
+
+This folder contains the Arduino sketches used to test individual sensors and run full data acquisition on the Arduino Uno R4 Minima.
+
+## Structure
+
+- **`operating_script.ino`** — Main acquisition and control sketch. Reads the HX711 load cell, ACS712 current sensor, TCRT5000 IR tachometer, and MPU-6050 IMU, drives the ESC PWM signal, handles serial commands (`zero`, `tare`, `arm`, `log`, `stoplog`, `vib`, `x`), and enforces throttle/current safety limits.
+- **`tests/`** — Standalone sketches for verifying each sensor individually before full integration (`test_current/`, `test_rpm/`, `test_imu/`, `test_load_cell/`).
