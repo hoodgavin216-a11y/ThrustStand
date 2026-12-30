@@ -1,0 +1,8 @@
+# Hardware Overview
+
+This folder contains the bill of materials and electrical wiring documentation for the thrust stand.
+
+## Contents
+
+- **`parts_list.md`** — Full bill of materials with links, pricing, and component roles.
+- **`wiring_block_diagram.png`** — High-level wiring diagram showing sensor, ESC, power, and Arduino Uno R4 Minima connections.
