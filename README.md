@@ -69,8 +69,6 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
 ### Electrical
 
-![Schematic](docs/images/schematic.png)
-
 | Component | Function | Arduino Pin | Notes |
 |-----------|----------|-------------|-------|
 | ACS712 current sensor | Motor current | A0 | In series on the +12 V line to the ESC |
@@ -122,8 +120,6 @@ Individual test sketches live in `firmware/tests/`:
 - `test_rpm/` - TCRT5000
 - `test_imu/` - MPU-6050
 - `test_load_cell` - Load_Cell + HX711
-
-![Wiring](docs/images/wiring.jpg)
 
 ## Calibration
 
