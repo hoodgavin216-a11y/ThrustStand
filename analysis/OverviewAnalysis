@@ -1,6 +1,9 @@
-Folder countaining all key and practice analysis files. 
+# Analysis Overview
 
-All code is ran and writen in Google Colab, a free cloud-based python environment not dissimilar to Jupyter Notebook.
-The folder includes all of the work done for this project inrelation to anaylsis, including learning how to use Google Colab.
-It includes all programs as well as their corresponding tests.
-Each file is orginized by relevance and recency using number ordering at the start of the file. 
+This folder contains the Python/Google Colab notebooks and generated outputs used to process raw CSV logs from the thrust stand into propulsion efficiency, momentum-theory, and vibration FFT results.
+
+## Structure
+
+- **`scripts/`** — Final analysis notebooks (`Momentum_Theory_Function.ipynb`, `FFT_Function.ipynb`), plus earlier iterations in `progress/`.
+- **`results/momentum/`** — Per-run CSVs (`momentum_results_run1.csv`–`run4.csv`), combined/averaged data (`momentum_all_runs.csv`, `momentum_summary_avg.csv`), and summary plots (`Momentum_Analysis_IMAGE.png`, `momentum_summary_4panel.png`).
+- **`results/vibration/`** — FFT spectrum CSVs for 0–50% throttle (`FFT_Spectrum_Results0.csv`–`50.csv`), summary data (`.vibration_fft_summary.csv`), and the combined spectrum plot (`0-50_FFT_IMAGE.png`).
