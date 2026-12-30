@@ -1,0 +1,9 @@
+# Data Overview
+
+This folder contains the raw CSV and text logs recorded from the thrust stand during setup, full throttle sweeps, and vibration burst tests.
+
+## Structure
+
+- **`full_stand_test/`** — Final 20–50% throttle sweep CSV logs (`V2RUN1-20-50.csv`–`V2RUN4-20-50.csv`).
+- **`setup/`** — Early bench-testing, calibration, and raw serial logs (`#Test12_23_2026UNCLEAN.txt`, `20-50_TEST1-12-23-2026.txt`, `RUN-20-50-NUM1-12-23-2026.csv`, `RUN-20-50-NUM2-12-23-2026.csv`).
+- **`vibration_test/`** — 1-second 1000 Hz IMU burst logs for FFT analysis across 0–50% throttle (`RUN-VIB0.csv`, `RUN-VIB20.csv`–`RUN-VIB50.csv`).
