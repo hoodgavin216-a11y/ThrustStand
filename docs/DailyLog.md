@@ -91,8 +91,10 @@ Also working on key limitations of the script (such as v_0 = 0, or flat disk ina
 Fixed key inaccuracies within the script: eliminating NaNs and 0s in sensor readings, adding log graph, and re-creating density function. 
 
 12/8/2026
+Refined momentum theory script to get it ready for data. 
 
 12/9/2026
+Refined vibration (FFT) script to get it ready for data. 
 
 12/10/2026
 Received the rest of the parts from GT grant.
