@@ -1,0 +1,3 @@
+# Exclude specific heavy notebooks from GitHub's language bar
+analysis/scripts/Momentum_Theory_Function.ipynb linguist-detectable=false
+analysis/scripts/FFT_Function.ipynb linguist-detectable=false
