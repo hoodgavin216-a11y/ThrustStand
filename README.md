@@ -39,7 +39,7 @@ Selecting the correct motor and propeller pairing depends heavily on the specifi
 
 <!-- Put this section in early: reviewers skim. Fill in after testing. -->
 
-| Test | Motor / Prop | Max Thrust (g) | Peak Current (A) | Efficiency (g/W) |
+| Test | Motor / Prop | Max Thrust (g) | Peak Current (A) | Efficiency (P_ideal / P_elec) |
 |------|--------------|----------------|------------------|------------------|
 | 1    | [2306 2400KV / 5x4.3x3 ]          | [120.73291]            | [3.39646 ]              | [0.12504 ]              |
 
@@ -81,7 +81,7 @@ Sensors -> Arduino Uno R4 -> USB serial -> CSV log -> Python / Colab analysis
 
 ## Firmware
 
-- **Sampling rate and loop structure:** Runs a continuous non-blocking loop using `millis()` (e.g., ~[X] Hz) that reads the ACS712 current sensor (`A0`), MPU-6050 IMU (`A4/A5` over I2C), and HX711 load cell (`D6/D7`) while driving the ESC PWM throttle command on `D9`.
+- **Sampling rate and loop structure:** Runs a continuous non-blocking loop using `millis()` that reads the ACS712 current sensor (`A0`), MPU-6050 IMU (`A4/A5` over I2C), and HX711 load cell (`D6/D7`) while driving the ESC PWM throttle command on `D9`.
 - **RPM calculation:** Uses a hardware interrupt on `D2` triggered by the TCRT5000 reflective IR sensor to count blade passes over a fixed window (or measure time between pulses with `micros()`), converting counts to RPM based on the passes of the black mark on the motor. 
 - **Serial output format:** Streams comma-separated rows over USB serial for an easy reformatting into a CSV in the format of:
   `timestamp_ms, throttle, thrust_g, current_A, rpm, ax, ay, az`
@@ -133,8 +133,8 @@ Before logging test runs, each sensor is calibrated using the constants and seri
 | **MPU-6050 (IMU)** | Range & scaling (`0x68`) | Accel `±8 g` (`4096.0` LSB/g), Gyro `±500 °/s` (`65.5` LSB/°/s) | Configured with the widest digital filter (`0x1A = 0x00`, ~260 Hz accel) and sampled at `1000 Hz` (`VIB_SAMPLES = 1000`, `VIB_PERIOD_US = 1000`) during `vib` bursts. |
 
 *Measurement uncertainty:* Uncertainty estimates are based on sensor resolution, averaging/sampling settings, and datasheet/environmental error sources:
-- **Thrust (HX711 + 5 kg load cell):** Resolution is 0.003 g/count (`1 / 360.602`), logged to `0.1 g`, with practical uncertainty dominated by thermal drift, hysteresis, and vibration/prop-wash coupling (`±[X] g` — verify by hanging a known mass repeatedly and taking the standard deviation).
-- **Current (ACS712 20 A):** At 12-bit ADC resolution (`5.0 V / 4095`) and `100 mV/A` sensitivity, the single-step resolution is **~0.012 A** (`12.2 mA`). Readings average 50 samples (`0.01 A` display), with practical uncertainty dominated by ESC switching noise and zero-drift (~`±[X] A`).
+- **Thrust (HX711 + 5 kg load cell):** Resolution is 0.003 g/count (`1 / 360.602`), logged to `0.1 g`, with practical uncertainty dominated by thermal drift, hysteresis, and vibration/prop-wash coupling (verify by hanging a known mass repeatedly and taking the standard deviation).
+- **Current (ACS712 20 A):** At 12-bit ADC resolution (`5.0 V / 4095`) and `100 mV/A` sensitivity, the single-step resolution is **~0.012 A** (`12.2 mA`). Readings average 50 samples (`0.01 A` display), with practical uncertainty dominated by ESC switching noise and zero-drift (~`2±0.56 A`).
 - **RPM (TCRT5000 IR):** Using `PULSES_PER_REV = 1` over a **≥200 ms** window with a `1500 µs` debounce filter, microsecond timing resolution is well under 1% at typical speeds; dominant error comes from tape-edge jitter and missed/double-triggered pulses under vibration (caps cleanly below ~40,000 RPM).
 - **Vibration (MPU-6050):** Accel resolution is `1 / 4096.0 g` (`±0.00024 g/LSB`) at `±8 g` range, and gyro resolution is `1 / 65.5 °/s` (`±0.015 °/s/LSB`). During `vib` bursts (`1000 Hz` sample rate, `1 s` window), the FFT frequency resolution is **1 Hz** with a Nyquist limit of **500 Hz** (hardware LPF set to ~260 Hz accel bandwidth).
 
@@ -177,8 +177,8 @@ where $T$ is thrust (N), $\rho$ is air density (kg/m³), and $A$ is the propelle
 - Mount the stand rigidly to a heavy base or clamp it to a bench.
 - Use a prop guard or shield; wear eye protection.
 - Keep hands clear after arming; always disarm before touching the prop.
-- Follow the ESC arming sequence: [steps].
-- Current limit / fuse: [rating].
+- Follow the ESC arming sequence: Plug in power supply, wait for ESC beeps/confirmation, and send `arm` to the Arduino through the serial terminal.
+- Current limit / fuse: 10 amps.
 - Test in a clear area; keep loose items away from prop wash.
 
 ## Limitations and Future Work
